@@ -5,3 +5,46 @@
 body {
   background-color: #f8f3f0;
 }
+
+.dark body {
+  background-color: #0f172a;
+}
+
+/* ── CodeMirror dark mode ──────────────────────────────────────────────────── */
+
+.dark .cm-editor {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+.dark .cm-gutters {
+  background-color: #1e293b;
+  border-right-color: #334155;
+  color: #64748b;
+}
+
+.dark .cm-activeLineGutter {
+  background-color: #334155;
+}
+
+.dark .cm-activeLine {
+  background-color: rgba(51, 65, 85, 0.4);
+}
+
+.dark .cm-cursor,
+.dark .cm-cursor-primary {
+  border-left-color: #e2e8f0;
+}
+
+.dark .cm-focused .cm-selectionBackground,
+.dark .cm-selectionBackground {
+  background-color: rgba(59, 130, 246, 0.35) !important;
+}
+
+.dark .cm-foldPlaceholder {
+  background-color: #334155;
+  border-color: #475569;
+  color: #94a3b8;
+}
+
+.dark .ͼ1 .cm-scroller { color: #e2e8f0; }
