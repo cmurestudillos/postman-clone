@@ -1,42 +1,58 @@
 {
   "name": "postman-clone",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "author": "Carlos Mur",
   "license": "MIT",
-  "description": "Clon de la famosa herramienta para probar diseñar, construir e iterar API's.",
+  "description": "Clon de la famosa herramienta para probar, diseñar, construir e iterar APIs.",
   "dependencies": {
-    "@codemirror/basic-setup": "^0.18.2",
-    "@codemirror/commands": "^0.18.3",
-    "@codemirror/lang-json": "^0.18.0",
-    "@codemirror/view": "^0.18.17",
-    "@testing-library/jest-dom": "^5.16.4",
-    "@testing-library/react": "^13.3.0",
-    "@testing-library/user-event": "^13.5.0",
-    "axios": "^0.27.2",
-    "pretty-bytes": "^5.6.0",
-    "react": "^18.1.0",
-    "react-dom": "^18.1.0",
-    "react-loader-spinner": "^5.1.7-beta.1",
-    "react-router-dom": "^6.3.0",
-    "react-scripts": "5.0.1",
-    "react-tabs": "^5.1.0",
-    "uuid": "^8.3.2",
-    "web-vitals": "^2.1.4"
+    "@codemirror/commands": "^6.7.1",
+    "@codemirror/lang-json": "^6.0.1",
+    "@codemirror/lang-xml": "^6.1.0",
+    "@codemirror/state": "^6.4.1",
+    "@codemirror/view": "^6.35.3",
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "axios": "^1.7.9",
+    "codemirror": "^6.0.1",
+    "idb": "^8.0.3",
+    "pretty-bytes": "^6.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-loader-spinner": "^6.1.6",
+    "react-tabs": "^6.0.2",
+    "uuid": "^11.1.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "pnpm run build",
+    "deploy": "gh-pages -d dist",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc --noEmit"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+  "devDependencies": {
+    "@eslint/js": "^9.28.0",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.28.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "gh-pages": "^6.2.0",
+    "globals": "^16.2.0",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.60.1",
+    "vite": "^6.3.5",
+    "vite-plugin-pwa": "^1.3.0"
   },
   "browserslist": {
     "production": [
@@ -49,12 +65,5 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  },
-  "devDependencies": {
-    "autoprefixer": "^10.4.8",
-    "cross-env": "^7.0.3",
-    "gh-pages": "^4.0.0",
-    "postcss": "^8.4.16",
-    "tailwindcss": "^3.1.8"
   }
 }
